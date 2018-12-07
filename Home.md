@@ -1,1 +1,1 @@
-Welcome to the TupleNet wiki!
+* [Run testing](https://github.com/vipshop/TupleNet/wiki/Run-testing)
