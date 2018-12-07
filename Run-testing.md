@@ -34,3 +34,10 @@ You may had set http_proxy or https_proxy in you linux.
 It cause connection error while tuplenet try connecting to etcd.
 So please unset http_proxy and https_proxy
 ```
+
+## 2. Failed to create port in ovs when running test_simple_snat.sh/test_simple_dnat.sh/test_simple_tpctl.sh
+
+```
+The ovs instance which held by testcase may conflict with your system ovs instance.
+Please try to delete all your ovs bridge in your system or shutdown your ovs instance.
+```
